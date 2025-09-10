@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Astronomy Click Game</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Orbitron font for space vibe -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet" />
+  
+  <style>
+    /* Minimal inline styles for layout */
+    body {
+      font-family: 'Orbitron', sans-serif;
+      background: radial-gradient(ellipse at bottom, #1b2735 0%, #090a0f 100%);
+      color: #00ffff;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      overflow-x: hidden;
+    }
+    h1 {
+      margin: 30px 0 10px;
+      font-size: 3rem;
+      text-shadow: 0 0 10px #00bcd4;
+    }
+    #score, #timer {
+      font-size: 1.5rem;
+      margin: 10px 0;
+      text-shadow: 0 0 5px #00ffff;
+      display: inline-block;
+      min-width: 120px;
+    }
+    #game-area {
+      position: relative;
+      width: 90%;
+      max-width: 900px;
+      height: 500px;
+      margin: 20px auto 40px;
+      background: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1dsB0P6yiIrPE1rjPH67-f_umdVPGLFRLYA&s') no-repeat center center;
+      background-size: cover;
+      border-radius: 12px;
+      box-shadow: 0 0 40px rgba(0, 255, 255, 0.2);
+      border: 2px solid rgba(0, 255, 255, 0.3);
+      overflow: hidden;
+    }
+    #game-over {
+      font-size: 2rem;
+      color: #00ffff;
+      margin-top: 20px;
+      text-shadow: 0 0 15px #00ffff;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <h1>Focus</h1>
+    
+  </h1>
+  <div>
+    <span id="score">0</span>
+    <span id="timer">Time: 30s</span>
+  </div>
+  <div id="game-area"></div>
+  <div id="game-over"></div>
+
+  <script src="game.js"></script>
+</body>
+</html>

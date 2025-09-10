@@ -1,0 +1,53 @@
+/* Global Styling */
+body {
+  font-family: 'Orbitron', sans-serif;
+  text-align: center;
+  background: radial-gradient(ellipse at bottom, #1b2735 0%, #090a0f 100%);
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Import Orbitron font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+/* Header Styling */
+h1 {
+  margin-top: 30px;
+  font-size: 3em;
+  color: #e0e0e0;
+  text-shadow: 0 0 10px #00bcd4, 0 0 20px #00bcd4;
+}
+
+#game-area {
+  position: relative;
+  width: 90%;
+  max-width: 1000px;
+  height: 500px;
+  margin: 40px auto;
+  border-radius: 12px;
+  background-size: cover;
+  background-color: darkgrey;
+  box-shadow: 0 0 40px rgba(0, 255, 255, 0.2);
+  overflow: hidden;
+  border: 2px solid rgba(0, 255, 255, 0.3);
+}
+
+
+/* Circle / Planet Styling */
+.circle {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, #ffcc00, #ff8800);
+  position: absolute;
+  cursor: pointer;
+  box-shadow: 0 0 15px #ffcc00, 0 0 30px rgba(255, 136, 0, 0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.circle:hover {
+  transform: scale(1.3);
+  box-shadow: 0 0 25px #ffe066, 0 0 40px rgba(255, 255, 0, 0.7);
+}
